@@ -14,3 +14,16 @@ Here are some ideas to get you started:
 - 😄 Pronouns: ...
 - ⚡ Fun fact: ...
 -->
+
+<!-- LEETCODE-STATS:START -->
+## LeetCode
+
+[View my LeetCode profile](https://leetcode.com/u/Suraj_Patel_/)
+
+| Difficulty | Solved | Total |
+|---|---:|---:|
+| Easy | 3 | 979 |
+| Medium | 3 | 2160 |
+| Hard | 0 | 999 |
+| **All** | **6** | **4138** |
+<!-- LEETCODE-STATS:END -->
