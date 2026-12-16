@@ -24,6 +24,6 @@ Here are some ideas to get you started:
 |---|---:|---:|
 | Easy | 3 | 980 |
 | Medium | 3 | 2162 |
-| Hard | 0 | 1000 |
-| **All** | **6** | **4142** |
+| Hard | 0 | 1001 |
+| **All** | **6** | **4143** |
 <!-- LEETCODE-STATS:END -->
