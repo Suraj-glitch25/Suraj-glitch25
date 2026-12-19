@@ -22,8 +22,8 @@ Here are some ideas to get you started:
 
 | Difficulty | Solved | Total |
 |---|---:|---:|
-| Easy | 3 | 980 |
-| Medium | 3 | 2162 |
-| Hard | 0 | 1001 |
-| **All** | **6** | **4143** |
+| Easy | 3 | 981 |
+| Medium | 3 | 2164 |
+| Hard | 0 | 1002 |
+| **All** | **6** | **4147** |
 <!-- LEETCODE-STATS:END -->
